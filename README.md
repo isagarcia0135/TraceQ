@@ -6,7 +6,7 @@
 
 El diseño se realizó en **Figma**. Este repositorio reúne las pantallas exportadas y la documentación del producto.
 
-🔗 **Prototipo en Figma:** _[agrega aquí tu enlace]_
+🔗 **Prototipo en Figma:** https://www.figma.com/design/NsCDRTIfsgQQFDPCjNCN67/TraceQ?node-id=0-1&t=mSx8qhbhtpNTs4lK-1
 
 ---
 
